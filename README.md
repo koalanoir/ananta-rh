@@ -20,7 +20,7 @@ La solution propose trois espaces distincts :
 
 - Next.js 16 et React 19
 - TypeScript
-- Vinext / Vite
+- Next.js App Router
 - CSS responsive sans dépendance UI externe
 - Cloudflare Workers pour l’exécution hébergée
 
@@ -41,6 +41,8 @@ Le site est ensuite accessible à l’adresse indiquée dans le terminal.
 npm run lint
 npm test
 ```
+
+La commande `npm run build` génère une sortie Next.js native compatible avec Vercel.
 
 ## Structure principale
 
